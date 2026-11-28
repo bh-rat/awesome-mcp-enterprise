@@ -24,6 +24,8 @@ Categories mirror the main list. Add entries under the matching heading; leave a
 
 - **[Arbitus](https://github.com/arbitusgateway/arbitus)** - Rust-based open-source MCP security proxy with per-agent auth (API key, JWT/OIDC, mTLS), rate limiting, payload filtering, HITL approvals, and OPA/Rego policies. 🧪 🆓 🔑 🛡️
 
+- **[Coral](https://github.com/withcoral/coral)** - Open-source, self-hosted MCP gateway that fronts a team's own MCP servers and OpenAPI services alongside a built-in connector catalog, with per-tool Allow/Ask/Block policy, credentials agents never hold, and a sandboxed code mode. 🧪 🆓 🛡️
+
 - **[Elaichi](https://elaichi.ai)** - Hosted MCP gateway that puts 650+ connectors and a company's own remote MCP servers behind one org-wide OAuth endpoint, resolving every call against the current role of the person the agent acts for. 🧪 📜 🏥 🇪🇺 📘 🆓 🔑 🛡️
 
 - **[llmtrim](https://github.com/fkiene/llmtrim)** - Local proxy that compresses MCP tool output, prompts, and conversation history before they reach the model, with a quality gate that reverts any step that does not save tokens. 🧪 🆓
