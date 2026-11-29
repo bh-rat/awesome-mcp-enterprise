@@ -159,7 +159,7 @@
 
 - **[Tadata](https://tadata.com/)** - Convert your OpenAPI spec into MCP servers so your API is accessible to AI agents. 🧪 🆓 🔑
 
-- **[xmcp](https://xmcp.dev/)** - TypeScript framework for building and shipping MCP servers. Integrates with Next.js and deploys with zero config on Vercel. 🆓 🔑
+- **[xmcp](https://xmcp.dev/)** - TypeScript framework for building MCP servers, with file-based tools, prompts, and resources, React MCP Apps, and adapters for Next.js, Express, NestJS, and other web frameworks. 🆓 🔑
 
 - **[Zuplo](http://zuplo.com/)** - API Management Platform that lets you build MCP servers, generate them from your existing APIs, secure them with policies, and handles the hosting. 🔑 📜 🆓
 
