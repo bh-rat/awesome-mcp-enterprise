@@ -72,6 +72,8 @@ Categories mirror the main list. Add entries under the matching heading; leave a
 
 - **[Signet](https://github.com/Prismer-AI/signet)** - SDK and middleware that gives agents Ed25519 identity and cryptographically signs every MCP tool call, with encrypted key storage and hash-chained audit logs. 🧪 🆓 🛡️
 
+- **[Spellwarden](https://github.com/spellwarden-ai/spellwarden)** - Open-source scanner that probes remote MCP servers for auth and transport weaknesses and checks MCP client configs and agent skills in CI, with findings mapped to the OWASP MCP Top 10. 🧪 🆓 🛡️
+
 - **[ThumbGate](https://github.com/IgorGanapolsky/ThumbGate)** - Pre-action gates for AI coding agents that catch destructive operations before they hit your codebase. 🧪 🆓 🛡️
 
 ### Infrastructure & Deployment
