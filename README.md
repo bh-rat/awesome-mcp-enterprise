@@ -170,6 +170,8 @@
 
 - **[OpenAI Apps SDK](https://developers.openai.com/apps-sdk)** - Official SDK to build interactive apps in ChatGPT on MCP; reference implementation of the MCP Apps extension. 🧪 🔑
 
+- **[Present of AI](https://presentofai.com/mcp)** - Live read-only connector listed in Anthropic's Claude Directory and OpenAI's ChatGPT Plugin Directory exposing an open CC BY 4.0 AI timeline dataset and daily AI jobs tracker. 🆓
+
 ## Security & Governance
 *Security, observability, guardrails, identity, and governance for MCP implementations*
 
