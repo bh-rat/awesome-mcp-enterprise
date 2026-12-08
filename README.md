@@ -169,6 +169,7 @@
 - **[MCP-UI](https://mcpui.dev/)** - Open-source SDK for interactive MCP UI components that became the basis of the official MCP Apps extension; adopted by Postman, Shopify, Hugging Face, Goose, and ElevenLabs. 🆓
 
 - **[OpenAI Apps SDK](https://developers.openai.com/apps-sdk)** - Official SDK to build interactive apps in ChatGPT on MCP; reference implementation of the MCP Apps extension. 🧪 🔑
+- **[SpecStream](https://specstream.ai/mcp)** - Live web search, page extraction, structured datasets, and hosted MCP server with source URLs on every result.
 
 ## Security & Governance
 *Security, observability, guardrails, identity, and governance for MCP implementations*
