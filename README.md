@@ -185,6 +185,8 @@
 
 - **[Descope](https://www.descope.com/)** - Drop-in auth for AI agents and MCP via Inbound Apps, with custom scopes and fine-grained, tool-level permissions. 🔑 🆓 📜
 
+- **[Dexmond MCP Server](https://github.com/Dexmond-Technologies/dexmond-sdk/tree/main/packages/mcp-server)** - Zero-dependency EU-hosted MCP security, compliance, and DevSecOps server (`@dexmond/mcp-server`, 34 annotated tools): 62-detector DLP/PII redaction, OWASP LLM01 Prompt Guard, MCP tool-poisoning audit (`dexmond_mcp_audit`), 17-CWE code review, PostgreSQL/Supabase RLS auditing, static malware/APK inspection, and EU GDPR/AI Act screening. 🇪🇺 🛡️ 🆓
+
 - **[Invariant Labs](https://invariantlabs.ai/)** - Acquired by Snyk (June 2025). Now part of Snyk Labs, providing agentic AI security with Guardrails transparent security layer and MCP vulnerability protection. 🛡️ 
 
 - **[Ithena MCP Governance SDK](https://www.ithena.one/)** - End-to-end observability for MCP tools: monitor requests, responses, errors, and performance without code changes. 🔑 🛡️ 🆓
