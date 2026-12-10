@@ -125,6 +125,8 @@
 
 - **[WSO2 MCP Gateway](https://wso2.com/api-manager/ai-gateway/)** - Unified API and AI gateway to expose existing APIs as MCP tools with guardrails, policy enforcement, and enterprise identity integration. 🔑 🛡️ 📜
 
+- **[Ultra](https://github.com/ultramcp/ultra-plugins)** - Remote MCP (https://www.ultramcp.com/mcp) connecting AI clients to a team's Ultra workspace for shared knowledge, skills and work cards, with team permissions and access logs.
+
 
 ## Build Tools & Frameworks
 *Frameworks and SDKs for building custom MCP servers and clients*
