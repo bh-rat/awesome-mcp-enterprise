@@ -183,6 +183,8 @@
 
 - **[Barndoor AI](https://barndoor.ai/)** - Enterprise MCP access control and governance with ToolIQ for intelligent tool routing. Blocks risky AI actions and provides compliance reporting with audit logs. 🔑 🛡️
 
+- **[computer-use-mini](https://github.com/joenayer/computer-use-mini)** - Open-source (MIT) single-binary Rust MCP server for local browser, desktop, PTY, and filesystem control with per-agent constant-time capability URLs, per-tool policy gates (`Off`/`RO`/`Scoped`/`Full`), symlink-aware path guards, human takeover for 2FA, and structured `audit.jsonl` logging. 🛡️ 🆓
+
 - **[Descope](https://www.descope.com/)** - Drop-in auth for AI agents and MCP via Inbound Apps, with custom scopes and fine-grained, tool-level permissions. 🔑 🆓 📜
 
 - **[Invariant Labs](https://invariantlabs.ai/)** - Acquired by Snyk (June 2025). Now part of Snyk Labs, providing agentic AI security with Guardrails transparent security layer and MCP vulnerability protection. 🛡️ 
