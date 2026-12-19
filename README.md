@@ -234,6 +234,8 @@
 - **[Unified.to](https://unified.to/)** - Real-time Data Infrastructure. Unified API + MCP that unlocks customer data from 347+ sources across 21+ categories for B2B SaaS and AI-native products. 📜 🇪🇺 🔑
 
 
+- **[ClickHouse Loom](https://github.com/ClickHouse/loom)** - Open-source (Apache-2.0), self-hosted context plane for coding agents over Streamable HTTP MCP. Combines persistent code-linked memory (with automatic stale-memory detection), code indexing, document search, RBAC/namespaces, and Kubernetes Helm deployment on one server.
+
 ## MCP Directories & Marketplaces
 *Curated collections and marketplaces of pre-built MCP servers for various integrations*
 
