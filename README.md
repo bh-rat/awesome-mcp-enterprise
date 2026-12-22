@@ -235,6 +235,8 @@
 
 
 ## MCP Directories & Marketplaces
+
+- [WebMCPly MCP Directory](https://webmcply.com/mcp-directory) - Searchable directory of MCP servers for AI agents organized by category, capability, and setup details.
 *Curated collections and marketplaces of pre-built MCP servers for various integrations*
 
 - **[Awesome MCP Servers](https://github.com/wong2/awesome-mcp-servers)** - Curated list of MCP servers, tools, and related resources. 🆓
