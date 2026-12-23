@@ -205,6 +205,7 @@
 
  - **[SGNL](https://sgnl.ai/)** - Acquired by CrowdStrike (January 2026, $740M). Continuous Identity platform for real-time access control across human, non-human, and AI identities. 🔑 🛡️ 📜
 
+- **[Sipiteno Agent Pre-checks](https://sipiteno.com/mcp)** - Remote MCP server exposing 645 pay-per-call compliance, vendor legal risk (ToS/Privacy/DPA audit), OFAC sanctions, EU VAT, and transaction guardrails over x402 v2 (USDC) and Stripe MPP, with free previews. 🛡️ 🆓
 - **[Stytch](https://stytch.com/)** - Auth infrastructure with Connected Apps purpose-built as an OAuth provider for MCP servers, including Dynamic Client Registration. 🔑 🆓 📜
 
 - **[WorkOS](https://workos.com/mcp)** - Spec-compliant OAuth 2.1 authorization for MCP servers, plus SSO, SCIM, and audit logs; powers Anthropic, OpenAI, Cursor, and Perplexity. 🔑 🆓 📜
