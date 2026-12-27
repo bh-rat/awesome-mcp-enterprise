@@ -129,6 +129,8 @@
 ## Build Tools & Frameworks
 *Frameworks and SDKs for building custom MCP servers and clients*
 
+- **[Alook MCP Config Converter](https://alook.ai/tools/mcp-config-converter)** - Free, browser-local converter that translates MCP server configurations across Claude Code, Codex, OpenCode, and Cursor formats with zero network uploads. 🆓
+
 - **[ContexaAI](https://www.contexaai.com/)** - Firebase for MCP servers: build, test, debug, and deploy MCP servers with OAuth support. 🔑 🆓 🇪🇺
 
  - **[Dummy MCP](https://dummymcp.com/)** - Create prototype MCP servers instantly: define tools and mock responses to test LLM interactions and iterate quickly. 🆓 🇪🇺 🔑
