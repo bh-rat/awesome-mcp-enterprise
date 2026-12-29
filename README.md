@@ -311,3 +311,4 @@ Contributions are welcome — please read our [contribution guidelines](CONTRIBU
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work.
+- [RankInPublic MCP](https://github.com/sonnet35/rankinpublic-agents) - Zero-auth remote Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`) for submitting SaaS products to RankInPublic (DR 55) and verifying backlinks.
